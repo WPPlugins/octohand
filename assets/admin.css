@@ -1,0 +1,73 @@
+/* Octohand admin screens. Built on WordPress admin colours so it matches any scheme. */
+
+.octohand-wrap { max-width: 1200px; }
+.octohand-title { display: flex; align-items: baseline; gap: .5em; }
+.octohand-title span { color: #646970; font-weight: 400; }
+.octohand-tabs { margin-bottom: 20px; }
+.octohand-lead { font-size: 14px; max-width: 760px; }
+
+.octohand-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; margin: 20px 0; }
+.octohand-span-2 { grid-column: 1 / -1; }
+@media (max-width: 960px) { .octohand-grid { grid-template-columns: 1fr; } }
+
+.octohand-card { background: #fff; border: 1px solid #c3c4c7; border-radius: 4px; padding: 16px 20px; box-shadow: 0 1px 1px rgba(0, 0, 0, .04); }
+.octohand-card > h2:first-child { margin-top: 0; display: flex; align-items: center; gap: .5em; }
+.octohand-fresh { border-left: 4px solid #00a32a; margin: 20px 0; }
+
+.octohand-copy { display: flex; align-items: flex-start; gap: 8px; margin: 8px 0 12px; }
+.octohand-copy code, .octohand-copy pre { flex: 1; min-width: 0; margin: 0; padding: 8px 10px; background: #f6f7f7; border: 1px solid #dcdcde; border-radius: 3px; font-size: 13px; overflow-x: auto; word-break: break-all; }
+.octohand-copy pre { white-space: pre; word-break: normal; max-height: 320px; }
+.octohand-copy .button { flex: none; }
+
+.octohand-stats { display: flex; flex-wrap: wrap; gap: 24px; margin: 16px 0 0; }
+.octohand-stats strong { font-size: 22px; display: block; line-height: 1.2; }
+
+.octohand-guide-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+.octohand-guide-tab { border: 1px solid #c3c4c7; background: #f6f7f7; border-radius: 16px; padding: 4px 12px; cursor: pointer; font-size: 13px; }
+.octohand-guide-tab.is-active { background: #2271b1; border-color: #2271b1; color: #fff; }
+.octohand-guide-tab:focus-visible { outline: 2px solid #2271b1; outline-offset: 2px; }
+.octohand-guide-panel { display: none; }
+.octohand-guide-panel.is-active { display: block; }
+.octohand-guide-panel ol { margin-left: 1.4em; }
+.octohand-hint { background: #f0f6fc; border-left: 4px solid #72aee6; padding: 8px 12px; margin: 0 0 12px; }
+
+.octohand-checks, .octohand-feed { margin: 0 0 12px; }
+.octohand-checks li { padding-left: 20px; position: relative; margin-bottom: 10px; }
+.octohand-dot { position: absolute; left: 0; top: 4px; width: 10px; height: 10px; border-radius: 50%; background: #00a32a; }
+.octohand-checks .is-warn .octohand-dot { background: #dba617; }
+.octohand-checks .is-fail .octohand-dot { background: #d63638; }
+.octohand-feed li { display: flex; justify-content: space-between; gap: 8px; border-bottom: 1px solid #f0f0f1; padding: 4px 0; }
+.octohand-feed li.is-error code { color: #d63638; }
+.octohand-feed span { color: #646970; font-size: 12px; text-align: right; }
+
+.octohand-table td, .octohand-table th { vertical-align: top; }
+.octohand-table tr.is-expired td { opacity: .55; }
+.octohand-table pre { white-space: pre-wrap; max-width: 420px; max-height: 260px; overflow: auto; font-size: 12px; }
+.octohand-inline-form { display: inline; }
+.octohand-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 12px; }
+.octohand-filters { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 12px 0; }
+
+.octohand-badge { display: inline-block; font-size: 11px; line-height: 1; padding: 3px 6px; border-radius: 3px; background: #dcdcde; color: #1d2327; font-weight: 500; vertical-align: middle; }
+.octohand-badge.is-read { background: #d1e4dd; color: #0a4b35; }
+.octohand-badge.is-write { background: #fcf0d1; color: #6e4a00; }
+.octohand-badge.is-admin { background: #f2dede; color: #7a1c1c; }
+.octohand-badge.is-danger { background: #d63638; color: #fff; }
+.octohand-badge.is-external { background: #e5e5f7; color: #2c2c7a; }
+.octohand-badge.is-muted { background: #f0f0f1; color: #646970; }
+
+.octohand-groups { display: grid; gap: 8px; margin: 16px 0 24px; }
+.octohand-group { background: #fff; border: 1px solid #c3c4c7; border-radius: 4px; }
+.octohand-group summary { display: flex; justify-content: space-between; align-items: center; padding: 10px 14px; cursor: pointer; }
+.octohand-group.is-unavailable summary span { color: #8c8f94; }
+.octohand-group > p, .octohand-group > ul { margin: 0 14px 12px; }
+.octohand-switch span { font-weight: 600; margin-left: 4px; }
+.octohand-count { color: #646970; font-size: 12px; }
+.octohand-tool-list { columns: 2; column-gap: 24px; }
+.octohand-tool-list li { break-inside: avoid; margin-bottom: 6px; }
+.octohand-tool-desc { color: #646970; margin-left: 4px; }
+@media (max-width: 960px) { .octohand-tool-list { columns: 1; } }
+
+.octohand-diff dt { font-weight: 600; margin-top: 6px; }
+.octohand-diff dd { margin: 0; font-size: 12px; word-break: break-word; }
+.octohand-diff del { color: #b32d2e; }
+.octohand-diff ins { color: #007017; text-decoration: none; }
