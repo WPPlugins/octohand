@@ -1,8 +1,8 @@
 <?php
 /**
- * Plugin Name:       Octohand
+ * Plugin Name:       Octohand – MCP Server for Claude, Cursor & AI Agents, with Undo
  * Description:       Turn your site into an MCP server so Claude, Cursor and other AI agents can manage your content, WooCommerce store and SEO fields, with undo.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 6.2
  * Requires PHP:      7.4
  * Author:            Syed Shahzaib Hassan
@@ -17,7 +17,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'OCTOHAND_VERSION', '1.0.0' );
+define( 'OCTOHAND_VERSION', '1.0.1' );
 define( 'OCTOHAND_FILE', __FILE__ );
 define( 'OCTOHAND_DIR', plugin_dir_path( __FILE__ ) );
 define( 'OCTOHAND_URL', plugin_dir_url( __FILE__ ) );
